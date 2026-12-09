@@ -5,9 +5,9 @@
   "loader": "neoforge",
   "version_loader": "21.1.265",
   "version_last": "0",
-  "status": "non",
+  "status": "release",
   "description": "Сборка доработки Reap.",
-  "detals": "Пока не объявлены",
+  "detals": "* Паразиты\n* Хорошая оптимизация\n* Новые возможности и блоки\n* Уникальные возможности и функционал.",
   "url": "https://github.com/ToxsikCreeper/ToxsikCreeperAssets/releases/download/Reap_TxEdition/",
   "ico": "https://raw.githubusercontent.com/ToxsikCreeper/ToxsikCreeperAssets/main/ico/Reap_TxEdition/ico.png",
   "bacs": "https://raw.githubusercontent.com/ToxsikCreeper/ToxsikCreeperAssets/main/ico/Reap_TxEdition/bacs.png"
